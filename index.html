@@ -1,0 +1,106 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Coffee Shop</title>
+    <link rel="icon" href="./logo.png" type="icon/image" />
+    <style>
+      /* Universal Selector */
+      * {
+        background-color: #f5f5dc;
+      }
+
+      /* Type Selector */
+      h1 {
+        color: rgb(185, 11, 11);
+      }
+
+      h2 {
+        color: brown;
+      }
+
+      /* Header */
+      #header {
+        background-color: brown;
+        text-align: center;
+        padding: 20px;
+      }
+
+      /* ID selctor */
+      #about {
+        background-color: #fff8dc;
+        padding: 15px;
+      }
+
+      /* Class slector */
+      .menu {
+        color: darkgreen;
+      }
+
+      /* Child Selector */
+      .menu > li {
+        color: navy;
+      }
+
+      /* ID slector */
+      #offers {
+        background-color: lightyellow;
+        padding: 15px;
+      }
+
+      /* Descendant  */
+      #offers p {
+        color: darkred;
+      }
+
+      /* Adjacent Sibling */
+      h2 + p {
+        color: rgb(32, 151, 111);
+      }
+
+      /* General sibling */
+      h2 ~ p {
+        font-style: italic;
+      }
+
+      /* ID Selector */
+      #contact {
+        background-color: lightgray;
+        padding: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="header">
+      <h1>COFFEE SHOP</h1>
+      <p>Fresh Coffee Every Day</p>
+    </div>
+
+    <div id="about">
+      <h2>About Our Coffee</h2>
+      <p>We serve fresh and delicious coffee made from high-quality beans.</p>
+    </div>
+
+    <div>
+      <h2>Our Menu</h2>
+
+      <ul class="menu">
+        <li>Espresso</li>
+        <li>Latte</li>
+        <li>Cappuccino</li>
+        <li>Cold Brew</li>
+      </ul>
+    </div>
+
+    <div id="offers">
+      <h2>Special Offers</h2>
+      <p>Buy 2 coffees and get 1 free.</p>
+      <p>20% discount on weekends.</p>
+    </div>
+
+    <div id="contact">
+      <h2>Contact Us</h2>
+      <p>Phone: 03140566718</p>
+      <p>Email: coffeeshop@gmail.com</p>
+    </div>
+  </body>
+</html>
